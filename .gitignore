@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+data/
+data_pilot_lanjutan/
+data_utama/
+analisis_*/
+*.csv
